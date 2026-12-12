@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bright1-ai.github.io/briht/sitemap.xml
